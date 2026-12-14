@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7fb">
+    <title>Simple AI Chat</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="chat-shell">
+      <header class="chat-header">
+        <div class="brand-mark" aria-hidden="true">✦</div>
+        <div>
+          <h1>Insurance Policy Assistant</h1>
+          <p><span class="status-dot"></span> Answers from your policy documents</p>
+        </div>
+        <button class="clear-button" id="clear-chat" type="button">New chat</button>
+      </header>
+
+      <section class="conversation" id="conversation" aria-label="Conversation" aria-live="polite">
+        <div class="message assistant-message">
+          <div class="avatar" aria-hidden="true">✦</div>
+          <div class="bubble">Hi! Ask me about payment due dates or terms in the loaded policy documents. I’ll tell you when the documents don’t have the answer.</div>
+        </div>
+      </section>
+
+      <form class="composer" id="chat-form">
+        <label class="sr-only" for="message-input">Your message</label>
+        <textarea id="message-input" rows="1" maxlength="4000" placeholder="Ask about a policy or payment deadline..." required></textarea>
+        <button class="send-button" id="send-button" type="submit" aria-label="Send message">
+          <span aria-hidden="true">↑</span>
+        </button>
+        <p class="hint">Enter to send · Shift + Enter for a new line</p>
+      </form>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

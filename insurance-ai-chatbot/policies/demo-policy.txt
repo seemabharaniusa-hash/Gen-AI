@@ -1,0 +1,13 @@
+ILLUSTRATIVE DEMO POLICY - NOT A REAL INSURANCE CONTRACT
+
+This fictional example is included to demonstrate policy-document search. Do not
+use these terms to make an actual payment or coverage decision.
+
+Premium payment example:
+- A sample premium is due on June 15, 2027.
+- In this fictional example, the payment grace period is 10 calendar days after
+  the due date. The last day in the example grace period is June 25, 2027.
+- Real due dates and grace periods vary by policy, insurer, jurisdiction, and
+  billing notice. Always use the due date shown on your own billing statement.
+- This example does not determine whether coverage is active or whether a payment
+  was received. Contact the insurer for account-specific payment status.
