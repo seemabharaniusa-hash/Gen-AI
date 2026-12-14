@@ -30,6 +30,10 @@ Place `.txt`, `.md`, or text-based `.pdf` policy documents in the `policies` fol
 
 The assistant should not guess missing policy details. Verify all real payment dates and coverage decisions with your insurer or billing statement.
 
+## Continuous integration
+
+GitHub Actions runs the unit tests and compiles the Python modules on pushes and pull requests that change this project. The workflow can also be started manually from the repository's Actions tab.
+
 ## Configuration
 
 The app defaults to OpenAI's API and the `gpt-4o-mini` model. Set these optional environment variables before starting the server to use a different model or compatible endpoint:
